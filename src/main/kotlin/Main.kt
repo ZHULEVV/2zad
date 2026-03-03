@@ -23,8 +23,8 @@ suspend fun findJsonFiles(dir: File): List<File> = withContext(Dispatchers.IO) {
 }
 
 fun main() = runBlocking {
-    val directoryPath = "/Users/egorzulev/test-duplicates"  // ← поменяй здесь
-    val timeoutSeconds = 12L                   // ← можно менять
+    val directoryPath = "/Users/egorzulev/test-duplicates"
+    val timeoutSeconds = 12L                   
 
     val rootDir = File(directoryPath)
     if (!rootDir.isDirectory) {
